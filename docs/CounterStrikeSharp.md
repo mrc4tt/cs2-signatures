@@ -1,6 +1,6 @@
 # CounterStrikeSharp
 
-Last updated: November 23, 2026 at 23:35:21 GMT
+Last updated: November 28, 2026 at 22:25:22 GMT
 
 * Manifests: [319757798029483889](https://steamdb.info/depot/2347771/history/?changeid=M:319757798029483889), [4380993310429599899](https://steamdb.info/depot/2347773/history/?changeid=M:4380993310429599899)
 * Repository: https://github.com/mrc4tt/CounterStrikeSharp
@@ -483,6 +483,30 @@ Reference column: ✅ matches the 14201 analysis &middot; 🕓 the analysis uses
 </pre>
 </td></tr>
 <tr><td>✅</td><td>✅</td><td>Linux</td><td>server</td><td>1</td><td>
+<pre>
+\x48\x85\xF6\x74\x2A\xE9\x2A\x2A\x2A\x2A\x66\x0F\x1F\x44\x00\x00\xC3\xCC\xCC\xCC\xCC\xCC\xCC\xCC\xCC\xCC\xCC\xCC\xCC\xCC\xCC\xCC\x55\x48\x89\xE5\x41\x54\x41\x89\xF4
+</pre>
+</td><td>
+<pre>
+48 85 F6 74 ? E9 ? ? ? ? 66 0F 1F 44 00 00 C3 CC CC CC CC CC CC CC CC CC CC CC CC CC CC CC 55 48 89 E5 41 54 41 89 F4
+</pre>
+</td></tr>
+</table>
+
+### CPlayer_WeaponServices_RemovePlayerItem
+
+<table>
+<tr><th>Status</th><th>Ref</th><th>Platform</th><th>Library</th><th>Matches</th><th>CODE-Style</th><th>IDA-Style</th></tr>
+<tr><td>✅</td><td>❔</td><td>Windows</td><td>server</td><td>1</td><td>
+<pre>
+\x48\x85\xD2\x0F\x84\x2A\x2A\x2A\x2A\x48\x89\x5C\x24\x2A\x57\x48\x83\xEC\x2A\x48\x8B\xDA\x48\x8B\xF9\xE8\x2A\x2A\x2A\x2A\x48\x3B\xC3
+</pre>
+</td><td>
+<pre>
+48 85 D2 0F 84 ? ? ? ? 48 89 5C 24 ? 57 48 83 EC ? 48 8B DA 48 8B F9 E8 ? ? ? ? 48 3B C3
+</pre>
+</td></tr>
+<tr><td>✅</td><td>❔</td><td>Linux</td><td>server</td><td>1</td><td>
 <pre>
 \x48\x85\xF6\x74\x2A\xE9\x2A\x2A\x2A\x2A\x66\x0F\x1F\x44\x00\x00\xC3\xCC\xCC\xCC\xCC\xCC\xCC\xCC\xCC\xCC\xCC\xCC\xCC\xCC\xCC\xCC\x55\x48\x89\xE5\x41\x54\x41\x89\xF4
 </pre>

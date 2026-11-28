@@ -1,6 +1,6 @@
 # Signature fragility
 
-Last updated: November 23, 2026 at 23:35:21 GMT
+Last updated: November 28, 2026 at 22:25:22 GMT
 
 How often each signature has gone broken or ambiguous across the tracked history (each counted transition is one episode, not one run). Signatures with no episodes are summarised, not listed.
 
@@ -8,7 +8,7 @@ How often each signature has gone broken or ambiguous across the tracked history
 
 | Project | Signature | Platform | Breaks | Ambiguous | Now |
 |---|---|---|---|---|---|
-| CounterStrikeSharp | `CCSNavArea_IsValidNavMesh` | windows | 5 | 0 | broken |
+| CounterStrikeSharp | `CCSNavArea_IsValidNavMesh` | windows | 5 | 0 | ok |
 | CounterStrikeSharp | `CCSPointScript_OnCustomHudClicked` | windows | 5 | 0 | ok |
 | CounterStrikeSharp | `CCSPointScript_OnCustomHudClicked` | linux | 4 | 0 | ok |
 | CounterStrikeSharp | `CBaseModelEntity_SetModel` | windows | 3 | 0 | ok |
@@ -23,7 +23,7 @@ How often each signature has gone broken or ambiguous across the tracked history
 | WeaponPaints | `CCSPlayer_ItemServices::SetWearables` | linux | 2 | 0 | ok |
 | CounterStrikeSharp | `CBaseModelEntity_SetModel` | linux | 1 | 0 | ok |
 | CounterStrikeSharp | `CBasePlayerPawn_RemovePlayerItem` | linux | 1 | 0 | ok |
-| CounterStrikeSharp | `CBasePlayerPawn_RemovePlayerItem` | windows | 0 | 1 | ambiguous |
+| CounterStrikeSharp | `CBasePlayerPawn_RemovePlayerItem` | windows | 0 | 1 | ok |
 | CounterStrikeSharp | `CBaseTrigger_EndTouch` | linux | 1 | 0 | ok |
 | CounterStrikeSharp | `CBaseTrigger_EndTouch` | windows | 1 | 0 | ok |
 | CounterStrikeSharp | `CBaseTrigger_StartTouch` | linux | 1 | 0 | ok |
@@ -31,8 +31,8 @@ How often each signature has gone broken or ambiguous across the tracked history
 
 ## Per project
 
-- **CounterStrikeSharp** - 124 tracked sig/platform pairs, 54 breakage episode(s), 92 never broken, 116 snapshot(s) of history.
-- **RetakesAllocator** - 6 tracked sig/platform pairs, 3 breakage episode(s), 3 never broken, 87 snapshot(s) of history.
-- **MatchZy** - 22 tracked sig/platform pairs, 6 breakage episode(s), 16 never broken, 92 snapshot(s) of history.
-- **WeaponPaints** - 28 tracked sig/platform pairs, 7 breakage episode(s), 22 never broken, 85 snapshot(s) of history.
-- **GameBanFix** - 4 tracked sig/platform pairs, 0 breakage episode(s), 4 never broken, 30 snapshot(s) of history.
+- **CounterStrikeSharp** - 124 tracked sig/platform pairs, 54 breakage episode(s), 92 never broken, 117 snapshot(s) of history.
+- **RetakesAllocator** - 6 tracked sig/platform pairs, 3 breakage episode(s), 3 never broken, 88 snapshot(s) of history.
+- **MatchZy** - 22 tracked sig/platform pairs, 6 breakage episode(s), 16 never broken, 93 snapshot(s) of history.
+- **WeaponPaints** - 28 tracked sig/platform pairs, 7 breakage episode(s), 22 never broken, 86 snapshot(s) of history.
+- **GameBanFix** - 4 tracked sig/platform pairs, 0 breakage episode(s), 4 never broken, 31 snapshot(s) of history.
