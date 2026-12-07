@@ -1,6 +1,6 @@
 # Documentation
 
-Last updated: November 28, 2026 at 22:25:22 GMT
+Last updated: December 7, 2026 at 23:00:18 GMT
 
 * [USAGE.md](USAGE.md) - what the marks mean, what to do about a broken signature, and how to get a plugin tracked.
 * [DEVELOPMENT.md](DEVELOPMENT.md) - how the pipeline works, notifications, reference validation, server setup, and the repository layout.

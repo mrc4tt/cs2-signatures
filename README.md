@@ -14,7 +14,7 @@ points at exactly one function in the binaries Valve ships right now.
 
 > ✅ **All 124 signature checks pass** on CS2 `1.42.0.1`.
 >
-> Last checked November 28, 2026 at 22:25:22 GMT &middot; 5 project(s) tracked
+> Last checked December 7, 2026 at 23:00:18 GMT &middot; 5 project(s) tracked
 
 <table>
 <tr><th>Project</th><th>Health</th><th>Signatures</th><th>Linux</th><th>Windows</th><th></th></tr>
@@ -30,7 +30,7 @@ points at exactly one function in the binaries Valve ships right now.
 * **CS2 build:** `1.42.0.1`
 * **Signatures:** 124 ok, 0 ambiguous, 0 broken (0 not-yet-validated)
 * **Offsets:** 46 ok, 0 stale, 0 without a reference
-* **Depot manifests:** [319757798029483889](https://steamdb.info/depot/2347771/history/?changeid=M:319757798029483889), [4380993310429599899](https://steamdb.info/depot/2347773/history/?changeid=M:4380993310429599899)
+* **Depot manifests:** [2136505413518053377](https://steamdb.info/depot/2347771/history/?changeid=M:2136505413518053377), [3928186611856118819](https://steamdb.info/depot/2347773/history/?changeid=M:3928186611856118819)
 * **Fragility over time:** [docs/stats.md](docs/stats.md)
 
 </details>

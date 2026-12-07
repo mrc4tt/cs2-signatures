@@ -1,6 +1,6 @@
 # Signature fragility
 
-Last updated: November 28, 2026 at 22:25:22 GMT
+Last updated: December 7, 2026 at 23:00:18 GMT
 
 How often each signature has gone broken or ambiguous across the tracked history (each counted transition is one episode, not one run). Signatures with no episodes are summarised, not listed.
 
@@ -31,7 +31,7 @@ How often each signature has gone broken or ambiguous across the tracked history
 
 ## Per project
 
-- **CounterStrikeSharp** - 124 tracked sig/platform pairs, 54 breakage episode(s), 92 never broken, 117 snapshot(s) of history.
+- **CounterStrikeSharp** - 126 tracked sig/platform pairs, 54 breakage episode(s), 94 never broken, 118 snapshot(s) of history.
 - **RetakesAllocator** - 6 tracked sig/platform pairs, 3 breakage episode(s), 3 never broken, 88 snapshot(s) of history.
 - **MatchZy** - 22 tracked sig/platform pairs, 6 breakage episode(s), 16 never broken, 93 snapshot(s) of history.
 - **WeaponPaints** - 28 tracked sig/platform pairs, 7 breakage episode(s), 22 never broken, 86 snapshot(s) of history.
