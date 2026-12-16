@@ -12,25 +12,33 @@ points at exactly one function in the binaries Valve ships right now.
 <!-- STATUS:START -->
 ## Current status
 
-> ✅ **All 124 signature checks pass** on CS2 `1.42.0.1`.
+> ❌ **1 of 124 signature checks are broken** on CS2 `1.42.0.2` - the affected plugins need regenerated signatures.
 >
-> Last checked December 7, 2026 at 23:05:16 GMT &middot; 5 project(s) tracked
+> Last checked December 16, 2026 at 23:10:07 GMT &middot; 5 project(s) tracked
 
 <table>
 <tr><th>Project</th><th>Health</th><th>Signatures</th><th>Linux</th><th>Windows</th><th></th></tr>
-<tr><td><a href="https://github.com/mrc4tt/CounterStrikeSharp">CounterStrikeSharp</a><br><sub>fork of <a href="https://github.com/roflmuffin/CounterStrikeSharp">roflmuffin/CounterStrikeSharp</a></sub></td><td><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmrc4tt%2Fcs2-signatures%2Fmain%2Freports%2FCounterStrikeSharp%2Fbadge.json" alt="CounterStrikeSharp"></td><td align="center">78/78</td><td align="center">✅</td><td align="center">✅</td><td><a href="https://github.com/mrc4tt/cs2-signatures/blob/main/docs/CounterStrikeSharp.md">details &rarr;</a></td></tr>
+<tr><td><a href="https://github.com/mrc4tt/CounterStrikeSharp">CounterStrikeSharp</a><br><sub>fork of <a href="https://github.com/roflmuffin/CounterStrikeSharp">roflmuffin/CounterStrikeSharp</a></sub></td><td><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmrc4tt%2Fcs2-signatures%2Fmain%2Freports%2FCounterStrikeSharp%2Fbadge.json" alt="CounterStrikeSharp"></td><td align="center">77/78</td><td align="center">✅</td><td align="center">❌</td><td><a href="https://github.com/mrc4tt/cs2-signatures/blob/main/docs/CounterStrikeSharp.md">details &rarr;</a></td></tr>
 <tr><td><a href="https://github.com/mrc4tt/cs2-retakes-allocator">cs2-retakes-allocator</a><br><sub>fork of <a href="https://github.com/yonilerner/cs2-retakes-allocator">yonilerner/cs2-retakes-allocator</a></sub></td><td><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmrc4tt%2Fcs2-signatures%2Fmain%2Freports%2FRetakesAllocator%2Fbadge.json" alt="cs2-retakes-allocator"></td><td align="center">6/6</td><td align="center">✅</td><td align="center">✅</td><td><a href="https://github.com/mrc4tt/cs2-signatures/blob/main/docs/RetakesAllocator.md">details &rarr;</a></td></tr>
 <tr><td><a href="https://github.com/mrc4tt/MatchZy">MatchZy</a><br><sub>fork of <a href="https://github.com/shobhit-pathak/MatchZy">shobhit-pathak/MatchZy</a></sub></td><td><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmrc4tt%2Fcs2-signatures%2Fmain%2Freports%2FMatchZy%2Fbadge.json" alt="MatchZy"></td><td align="center">18/18</td><td align="center">✅</td><td align="center">✅</td><td><a href="https://github.com/mrc4tt/cs2-signatures/blob/main/docs/MatchZy.md">details &rarr;</a></td></tr>
 <tr><td><a href="https://github.com/mrc4tt/cs2-WeaponPaints">WeaponPaints</a><br><sub>fork of <a href="https://github.com/Nereziel/cs2-WeaponPaints">Nereziel/cs2-WeaponPaints</a></sub></td><td><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmrc4tt%2Fcs2-signatures%2Fmain%2Freports%2FWeaponPaints%2Fbadge.json" alt="WeaponPaints"></td><td align="center">18/18</td><td align="center">✅</td><td align="center">✅</td><td><a href="https://github.com/mrc4tt/cs2-signatures/blob/main/docs/WeaponPaints.md">details &rarr;</a></td></tr>
 <tr><td><a href="https://github.com/mrc4tt/GameBanFix">GameBanFix</a><br><sub>fork of <a href="https://github.com/Cruze03/GameBanFix">Cruze03/GameBanFix</a></sub></td><td><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmrc4tt%2Fcs2-signatures%2Fmain%2Freports%2FGameBanFix%2Fbadge.json" alt="GameBanFix"></td><td align="center">4/4</td><td align="center">✅</td><td align="center">✅</td><td><a href="https://github.com/mrc4tt/cs2-signatures/blob/main/docs/GameBanFix.md">details &rarr;</a></td></tr>
 </table>
 
+<details open><summary>&#9660; CounterStrikeSharp broken / ambiguous signatures (1)</summary>
+
+<table>
+<tr><th>Linux</th><th>Windows</th><th>Subroutine</th></tr>
+<tr><td>✅</td><td>❌</td><td>CCSNavArea_IsValidNavMesh</td></tr>
+</table>
+</details>
+
 <details><summary>&#9660; Run details</summary>
 
-* **CS2 build:** `1.42.0.1`
-* **Signatures:** 124 ok, 0 ambiguous, 0 broken (0 not-yet-validated)
+* **CS2 build:** `1.42.0.2`
+* **Signatures:** 123 ok, 0 ambiguous, 1 broken (0 not-yet-validated)
 * **Offsets:** 15 ok, 0 stale, 8 without a reference
-* **Depot manifests:** [2136505413518053377](https://steamdb.info/depot/2347771/history/?changeid=M:2136505413518053377), [3928186611856118819](https://steamdb.info/depot/2347773/history/?changeid=M:3928186611856118819)
+* **Depot manifests:** [8287649012558413801](https://steamdb.info/depot/2347771/history/?changeid=M:8287649012558413801), [1437290436937770657](https://steamdb.info/depot/2347773/history/?changeid=M:1437290436937770657)
 * **Fragility over time:** [docs/stats.md](docs/stats.md)
 
 </details>

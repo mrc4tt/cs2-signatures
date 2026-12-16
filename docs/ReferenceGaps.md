@@ -1,6 +1,6 @@
 # Reference coverage gaps
 
-Last updated: December 7, 2026 at 23:05:16 GMT
+Last updated: December 16, 2026 at 23:10:07 GMT
 
 Symbols tracked by the signature tracker that the analysis cannot currently answer for.
 

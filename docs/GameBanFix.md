@@ -1,8 +1,8 @@
 # GameBanFix
 
-Last updated: December 7, 2026 at 23:05:16 GMT
+Last updated: December 16, 2026 at 23:10:07 GMT
 
-* Manifests: [2136505413518053377](https://steamdb.info/depot/2347771/history/?changeid=M:2136505413518053377), [3928186611856118819](https://steamdb.info/depot/2347773/history/?changeid=M:3928186611856118819)
+* Manifests: [8287649012558413801](https://steamdb.info/depot/2347771/history/?changeid=M:8287649012558413801), [1437290436937770657](https://steamdb.info/depot/2347773/history/?changeid=M:1437290436937770657)
 * Repository: https://github.com/mrc4tt/GameBanFix
 * Fork of: [Cruze03/GameBanFix](https://github.com/Cruze03/GameBanFix)
 * Gamedata: https://github.com/mrc4tt/GameBanFix/blob/main/gamedata/gamebanfix.games.txt

@@ -1,14 +1,14 @@
 {
   "project": "CounterStrikeSharp",
   "manifest": {
-    "2347771": "2136505413518053377",
-    "2347773": "3928186611856118819"
+    "2347771": "8287649012558413801",
+    "2347773": "1437290436937770657"
   },
   "reference": null,
   "gamedata_source": "mrc4tt/CounterStrikeSharp configs/addons/counterstrikesharp/gamedata/gamedata.json",
   "tally": {
-    "ok": 78,
-    "broken": 0,
+    "ok": 77,
+    "broken": 1,
     "ambiguous": 0,
     "no_binary": 0,
     "missing_sig": 0,
@@ -582,8 +582,8 @@
           "sig": "48 8D 05 ? ? ? ? 48 83 38 ? 0F 95 C0 C3"
         },
         "windows": {
-          "status": "ok",
-          "matches": 1,
+          "status": "broken",
+          "matches": 0,
           "library": "server",
           "sig": "48 83 3D E0 4F 56 ? ?"
         }
@@ -868,7 +868,7 @@
           "status": "ok",
           "linux": 26,
           "method": "anchored",
-          "func_va": "0x1995d70"
+          "func_va": "0x1995db0"
         }
       }
     },
@@ -917,7 +917,7 @@
           "status": "ok",
           "linux": 387,
           "method": "anchored",
-          "func_va": "0x18562d0"
+          "func_va": "0x1856310"
         }
       }
     },

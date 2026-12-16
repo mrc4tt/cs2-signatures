@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
   "label": "CounterStrikeSharp",
-  "message": "78 ok",
-  "color": "brightgreen"
+  "message": "1 broken / 77 ok",
+  "color": "red"
 }

@@ -1,8 +1,8 @@
 # CounterStrikeSharp
 
-Last updated: December 7, 2026 at 23:05:16 GMT
+Last updated: December 16, 2026 at 23:10:07 GMT
 
-* Manifests: [2136505413518053377](https://steamdb.info/depot/2347771/history/?changeid=M:2136505413518053377), [3928186611856118819](https://steamdb.info/depot/2347773/history/?changeid=M:3928186611856118819)
+* Manifests: [8287649012558413801](https://steamdb.info/depot/2347771/history/?changeid=M:8287649012558413801), [1437290436937770657](https://steamdb.info/depot/2347773/history/?changeid=M:1437290436937770657)
 * Repository: https://github.com/mrc4tt/CounterStrikeSharp
 * Fork of: [roflmuffin/CounterStrikeSharp](https://github.com/roflmuffin/CounterStrikeSharp)
 * Gamedata: https://github.com/mrc4tt/CounterStrikeSharp/blob/main/configs/addons/counterstrikesharp/gamedata/gamedata.json
@@ -711,7 +711,7 @@ Cell status: ✅ unique (1 match) &middot; ⚠️ ambiguous (>1) &middot; ❌ br
 
 <table>
 <tr><th>Status</th><th>Ref</th><th>Platform</th><th>Library</th><th>Matches</th><th>CODE-Style</th><th>IDA-Style</th></tr>
-<tr><td>✅</td><td>❔</td><td>Windows</td><td>server</td><td>1</td><td>
+<tr><td>❌</td><td>❔</td><td>Windows</td><td>server</td><td>0</td><td>
 <pre>
 \x48\x83\x3D\xE0\x4F\x56\x2A\x2A
 </pre>

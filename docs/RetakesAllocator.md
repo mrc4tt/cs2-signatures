@@ -1,8 +1,8 @@
 # cs2-retakes-allocator
 
-Last updated: December 7, 2026 at 23:05:16 GMT
+Last updated: December 16, 2026 at 23:10:07 GMT
 
-* Manifests: [2136505413518053377](https://steamdb.info/depot/2347771/history/?changeid=M:2136505413518053377), [3928186611856118819](https://steamdb.info/depot/2347773/history/?changeid=M:3928186611856118819)
+* Manifests: [8287649012558413801](https://steamdb.info/depot/2347771/history/?changeid=M:8287649012558413801), [1437290436937770657](https://steamdb.info/depot/2347773/history/?changeid=M:1437290436937770657)
 * Repository: https://github.com/mrc4tt/cs2-retakes-allocator
 * Fork of: [yonilerner/cs2-retakes-allocator](https://github.com/yonilerner/cs2-retakes-allocator)
 * Gamedata: https://github.com/mrc4tt/cs2-retakes-allocator/blob/main/Resources/RetakesAllocator_gamedata.json
